@@ -29,4 +29,4 @@
   * [Practice questions](/06-practice/practice-questions.md)
   * [Mock exam](/06-practice/mock-exam.md)
   * [Quick reference](/06-practice/quick-reference.md)
-  * [Glossary & acronyms](/06-practice/glossary.md)
+  * [Glossary & definitions](/06-practice/glossary.md)

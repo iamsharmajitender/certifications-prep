@@ -82,7 +82,7 @@ Each note page ends with **"Exam signals"** — the specific things the question
 | [practice-questions.md](06-practice/practice-questions.md) | ~60 MCQs with explanations |
 | [mock-exam.md](06-practice/mock-exam.md) | 60-question timed mock + answer key |
 | [quick-reference.md](06-practice/quick-reference.md) | One-page cram sheet |
-| [glossary.md](06-practice/glossary.md) | Acronyms + key-term lookup |
+| [glossary.md](06-practice/glossary.md) | Acronyms + definitions for every major exam concept (by domain) |
 
 ---
 
